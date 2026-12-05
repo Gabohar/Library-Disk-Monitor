@@ -7,6 +7,18 @@ A **JScript Panel 3** script for **foobar2000** that displays music library stat
 
 > **Compatibility Note:** This script is built exclusively for **JScript Panel 3** (`foo_jscript_panel3`) in **foobar2000**. It uses JScript Panel 3–specific drawing APIs (`gr.WriteText`, `gr.FillRectangle`, JSON font descriptors) and is **not** compatible with **Spider Monkey Panel** (`foo_spider_monkey_panel`) without porting the graphics layer.
 
+<img width="281" height="133" alt="Library   Disk Monitor - Each Hard Drive" src="https://github.com/user-attachments/assets/64955c53-896a-40b0-903d-63d0c19ccd33" />
+
+_Each Hard Drive View_
+
+<img width="279" height="134" alt="Library   Disk Monitor - Disk Overview" src="https://github.com/user-attachments/assets/72063cff-d16b-4884-bd27-265069944d09" />
+
+_Disk Overview_
+
+<img width="285" height="138" alt="Library   Disk Monitor - Tooltip Active" src="https://github.com/user-attachments/assets/e1ec95bc-6085-49a9-9d2e-fe9c7ec7085c" />
+
+_Tooltip Active_
+
 ## Features
 * **Panel Title Toggle:** Displays the script name (`Library & Disk Monitor`) above the stats to help identify the panel within custom layouts, and lets you toggle visibility via the right-click menu (`Show script title`).
 * **Library & Disk Overview:** Shows the number of library items, total library size in TB, and available free space, updating automatically every 60 seconds or whenever library tracks are added or removed.
