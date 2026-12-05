@@ -7,15 +7,15 @@ A **JScript Panel 3** script for **foobar2000** that displays music library stat
 
 > **Compatibility Note:** This script is built exclusively for **JScript Panel 3** (`foo_jscript_panel3`) in **foobar2000**. It uses JScript Panel 3–specific drawing APIs (`gr.WriteText`, `gr.FillRectangle`, JSON font descriptors) and is **not** compatible with **Spider Monkey Panel** (`foo_spider_monkey_panel`) without porting the graphics layer.
 
-<img width="281" height="133" alt="Library   Disk Monitor - Each Hard Drive" src="https://github.com/user-attachments/assets/64955c53-896a-40b0-903d-63d0c19ccd33" />
+<img width="279" height="134" alt="combined-view" src="https://github.com/user-attachments/assets/d2b8ed4d-7edd-4578-bdc4-49462ff301c4" />
 
-_Each Hard Drive View_
+_Combined View_
 
-<img width="279" height="134" alt="Library   Disk Monitor - Disk Overview" src="https://github.com/user-attachments/assets/72063cff-d16b-4884-bd27-265069944d09" />
+<img width="281" height="133" alt="per-drive-view" src="https://github.com/user-attachments/assets/2654190c-c461-4c68-a752-bdbf3c7963dc" />
 
-_Disk Overview_
+_Per Drive View_
 
-<img width="285" height="138" alt="Library   Disk Monitor - Tooltip Active" src="https://github.com/user-attachments/assets/e1ec95bc-6085-49a9-9d2e-fe9c7ec7085c" />
+<img width="285" height="138" alt="tooltip-active" src="https://github.com/user-attachments/assets/baf2ed05-ec2e-4482-93fb-a2f7f7b5de66" />
 
 _Tooltip Active_
 
