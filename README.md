@@ -7,15 +7,14 @@ A **JScript Panel 3** script for **foobar2000** that displays music library stat
 
 > **Compatibility Note:** This script is built exclusively for **JScript Panel 3** (`foo_jscript_panel3`) in **foobar2000**. It uses JScript Panel 3–specific drawing APIs (`gr.WriteText`, `gr.FillRectangle`, JSON font descriptors) and is **not** compatible with **Spider Monkey Panel** (`foo_spider_monkey_panel`) without porting the graphics layer.
 
-![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/7ecb2e7321657f102393fc503ef7f46b51bb3b97/Screenshots/combined-view.png)
+![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/1cd264a851d622b144901d3a417d7ac9d9920353/screenshots/combined-view.png)
 
 _Combined View_
 
-![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/7ecb2e7321657f102393fc503ef7f46b51bb3b97/Screenshots/per-drive-view.png) 
-
+![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/1cd264a851d622b144901d3a417d7ac9d9920353/screenshots/per-drive-view.png)
 _Per Drive View_
 
-![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/7ecb2e7321657f102393fc503ef7f46b51bb3b97/Screenshots/tooltip-active.png) 
+![image alt](https://github.com/Gabohar/Library-Disk-Monitor/blob/1cd264a851d622b144901d3a417d7ac9d9920353/screenshots/tooltip-active.png) 
 
 _Tooltip Active_
 
